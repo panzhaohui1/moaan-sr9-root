@@ -5,6 +5,14 @@
 
 > ⚠️ **风险提示**：刷机有风险，仅在你本人拥有的设备上操作。本仓库提供了原厂恢复包，正常情况下可随时刷回。操作前请确保电量充足、数据线可靠。
 
+## 📌 卡开机/变砖救机 → 先读成功经验指南
+
+**[RECOVERY_GUIDE.md](RECOVERY_GUIDE.md)** — 实测验证的救机成功路径 + 踩坑清单（避免走弯路）：
+- 拆机断电池 + UBOOT/GND 短接进 FEL → **写 RTC GP6=0x5C 进本机原厂 Recovery**（不用外机 u-boot）→ 刷原厂 boot → 删坏模块 → 恢复 Magisk root，**数据无损**。
+- 含 10 条踩坑清单（外机 u-boot 不匹配、Recovery 无法访问 /data、SRAM 地址覆盖、bulk 分块等）。
+
+详细原始复盘见 [SR9_RECOVERY_HANDOFF.md](SR9_RECOVERY_HANDOFF.md)。
+
 ## 设备信息
 
 | 项目 | 值 |
